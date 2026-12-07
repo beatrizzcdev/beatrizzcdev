@@ -1,174 +1,107 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6F4E37,50:A67C6B,100:D8B4A0&height=220&section=header&text=Beatriz%20Costa&fontSize=48&fontColor=FFF8F0&animation=fadeIn&fontAlignY=38&desc=c%C3%B3digo%20%E2%80%A2%20livros%20%E2%80%A2%20caf%C3%A9%20%E2%80%A2%20criatividade&descAlignY=58&descSize=17" width="100%"/>
+<img src="assets/banner.jpg" width="100%" alt="Midnight purple aesthetic banner"/>
 
-<br>
+# ☾ bea ✦
 
-### ୨୧ `💻 estudante de ADS • desenvolvedora em formação` ୨୧
+*developer · reader · dreamer*
 
-**aprendendo a transformar ideias em código ♡**
+`building things, collecting stories and chasing stars`
 
-<br>
-
-[![GitHub](https://img.shields.io/badge/GitHub-6F4E37?style=for-the-badge\&logo=github\&logoColor=FFF8F0)](https://github.com/beatrizzcdev)
-[![HTML5](https://img.shields.io/badge/HTML5-8B5E4B?style=for-the-badge\&logo=html5\&logoColor=FFF8F0)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-A67C6B?style=for-the-badge\&logo=css3\&logoColor=FFF8F0)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![Python](https://img.shields.io/badge/Python-C19A6B?style=for-the-badge\&logo=python\&logoColor=FFF8F0)](https://www.python.org/)
-[![Java](https://img.shields.io/badge/Java-8B6F61?style=for-the-badge\&logo=openjdk\&logoColor=FFF8F0)](https://www.java.com/)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Georgia&size=18&pause=1000&color=B99AD8&center=true&vCenter=true&width=500&lines=ADS+student+%40+IFMA;learning+to+code+one+day+at+a+time;turning+coffee+and+ideas+into+projects)](https://git.io/typing-svg)
 
 </div>
 
 ---
 
-## 🌙 sobre mim
+### ☽ about me
 
-```text
-╭──────────────────────────────────────────────────────╮
-│                                                      │
-│   ୨୧ oi, eu sou a Beatriz                           │
-│                                                      │
-│   🎓 estudante de ADS @ IFMA                        │
-│   💻 aprendendo desenvolvimento de software         │
-│   📚 apaixonada por livros e projetos               │
-│   🎨 tentando deixar tudo bonito E funcional        │
-│   ☕ movida a café e códigos duvidosos              │
-│                                                      │
-╰──────────────────────────────────────────────────────╯
+```yaml
+name: Beatriz Costa
+location: Brazil
+education: Analysis and Systems Development
+university: IFMA
+currently_learning:
+  - Java
+  - Python
+  - JavaScript
+  - HTML & CSS
+interests:
+  - programming
+  - books and literature
+  - music
+  - fantasy worlds
+  - Dungeons & Dragons
+  - gaming
 ```
 
-Atualmente estou construindo minha base em programação, desenvolvimento web e engenharia de software — um bug de cada vez ♡
+I'm an ADS student exploring the world of programming, learning something new with every project and trying to turn ideas into reality.
 
-> `se funciona, não mexe... a não ser que precise ficar mais bonito`
+When I'm not coding, you'll probably find me reading a book, listening to music, playing games or creating stories in imaginary worlds.
 
----
-
-## 🧸 estou aprendendo
+### ✧ tech stack
 
 <div align="center">
 
-| 🌐 Desenvolvimento Web | 🐍 Programação | 🛠️ Ferramentas |
-| :--------------------: | :------------: | :-------------: |
-|          HTML          |     Python     |       Git       |
-|           CSS          |      Java      |      GitHub     |
-|                        |        C       |     VS Code     |
-|                        |                |      Linux      |
+![Java](https://img.shields.io/badge/Java-211831?style=for-the-badge&logo=openjdk&logoColor=B99AD8)
+![Python](https://img.shields.io/badge/Python-211831?style=for-the-badge&logo=python&logoColor=B99AD8)
+![C](https://img.shields.io/badge/C-211831?style=for-the-badge&logo=c&logoColor=B99AD8)
+![HTML5](https://img.shields.io/badge/HTML5-211831?style=for-the-badge&logo=html5&logoColor=B99AD8)
+![CSS3](https://img.shields.io/badge/CSS3-211831?style=for-the-badge&logo=css3&logoColor=B99AD8)
+![JavaScript](https://img.shields.io/badge/JavaScript-211831?style=for-the-badge&logo=javascript&logoColor=B99AD8)
+
+![Git](https://img.shields.io/badge/Git-211831?style=for-the-badge&logo=git&logoColor=B99AD8)
+![GitHub](https://img.shields.io/badge/GitHub-211831?style=for-the-badge&logo=github&logoColor=B99AD8)
+![Linux](https://img.shields.io/badge/Linux-211831?style=for-the-badge&logo=linux&logoColor=B99AD8)
+![VS Code](https://img.shields.io/badge/VS_Code-211831?style=for-the-badge&logo=visualstudiocode&logoColor=B99AD8)
 
 </div>
 
-<br>
+### ⋆ currently...
+
+- 📚 reading: fantasy, romance and everything in between
+- 🎧 listening: Ariana Grande
+- 🎮 playing: Marvel Rivals
+- 🎲 rolling: Dungeons & Dragons
+- 💻 coding: learning, experimenting and building projects
+
+### ☾ featured projects
+
+**[Illuminis — Digital Book Collection](https://github.com/beatrizzcdev/illuminis-acervo)**
+
+A book collection platform developed as an academic project, featuring a cozy reading-inspired design and JavaScript functionality.
+
+*More projects coming soon...*
+
+### ✧ github statistics
 
 <div align="center">
 
-`HTML`　`CSS`　`Python`　`Java`　`C`　`Git`　`GitHub`　`Linux`
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=beatrizzcdev&show_icons=true&theme=midnight-purple&hide_border=true&title_color=B99AD8&icon_color=B99AD8&text_color=D8C7E5&bg_color=100D1C" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=beatrizzcdev&layout=compact&theme=midnight-purple&hide_border=true&title_color=B99AD8&text_color=D8C7E5&bg_color=100D1C" />
 
 </div>
 
----
+### ♡ beyond the code
 
-## 📚 projeto em destaque
+`books` · `music` · `fantasy` · `dark academia` · `gaming` · `D&D` · `programming`
+
+---
 
 <div align="center">
 
-# ✦ ILLUMINIS ✦
+*"A reader lives a thousand lives before he dies. The man who never reads lives only one."*
 
-### *um cantinho para quem ama livros*
+— George R. R. Martin
+
+☾
+
+**dream big, code harder.**
+
+*made with curiosity and a little bit of magic ♡*
 
 </div>
-
-**Illuminis** é um projeto acadêmico desenvolvido em grupo durante o curso de ADS
-
-A ideia é criar um acervo bibliotecário digital onde os usuários possam **explorar livros, descobrir novos títulos e organizar sua coleção** ♡
-
-```text
-📖 projeto        → acervo bibliotecário digital
-🎨 foco           → experiência do usuário e design
-🌐 tecnologias    → HTML • CSS
-👩🏻‍💻 equipe        → 3 estudantes
-🔧 desenvolvimento → Git • GitHub • branches
-```
-
-<div align="center">
-
-[![Ver projeto](https://img.shields.io/badge/📚%20VER%20O%20ILLUMINIS-6F4E37?style=for-the-badge\&labelColor=4A3325)](https://github.com/beatrizzcdev/illuminis-acervo)
-
-</div>
-
----
-
-## 🌱 minha jornada na programação
-
-```text
-                    ✦ JORNADA DA BEATRIZ ✦
-
-                            🎓
-                           ADS
-                            │
-                            ▼
-                    🧠 lógica de programação
-                            │
-              ┌─────────────┼─────────────┐
-              ▼             ▼             ▼
-           🐍 Python       ☕ Java        ⚙️ C
-              │             │             │
-              └─────────────┼─────────────┘
-                            ▼
-                     🌐 desenvolvimento web
-                            │
-                       HTML • CSS
-                            │
-                            ▼
-                     🔧 Git & GitHub
-                            │
-                            ▼
-                       🐧 Linux
-                            │
-                            ▼
-                        🚀 projetos
-```
-
----
-
-## 🎀 coisas que eu gosto
-
-<div align="center">
-
-📚 **livros**　•　💻 **programação**　•　🎧 **música**　•　🎨 **design**　•　🌙 **coisas bonitas**
-
-</div>
-
-Gosto de aprender **colocando a mão na massa**, principalmente quando posso misturar tecnologia e criatividade
-
-Então sim, provavelmente vou passar 40 minutos corrigindo um problema no CSS e mais 40 escolhendo o tom perfeito de marrom 😭
-
----
-
-## 🪴 no momento
-
-```text
-╭─────────────────────────────────────────────╮
-│                                             │
-│  📚 projetos acadêmicos                     │
-│  🌐 desenvolvimento web                     │
-│  🐍 fundamentos de programação              │
-│  ☕ programação orientada a objetos         │
-│  🔧 Git & GitHub                            │
-│  🐧 Linux                                   │
-│                                             │
-╰─────────────────────────────────────────────╯
-```
-
----
-
-<div align="center">
-
-### ୨୧ `aprendendo • construindo • descobrindo` ୨୧
-
-<br>
-
-🌙 ⋆｡°✩ 📚 ✩°｡⋆ ☕ ⋆｡°✩ 💻 ✩°｡⋆ 🌙
-
-<br><br>
-
 ![Profile Views](https://komarev.com/ghpvc/?username=beatrizzcdev\&color=8B6F61\&style=flat-square\&label=visitas)
 
 <br>
